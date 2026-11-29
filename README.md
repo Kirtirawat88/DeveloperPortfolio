@@ -1,93 +1,62 @@
-\# Kirti Rawat — Developer Portfolio
+# Kirti — Developer Portfolio
 
+> B.Tech CSE (AI/ML) Student | K.R. Mangalam University, Gurugram | Batch 2026-30
 
+---
 
-> B.Tech CSE Student | K.R. Mangalam University, Gurugram | Batch 2024-28
+- **Name:** Kirti
+- **Roll Number:** 2601730367
+- **Section:** H
+- **Course:** B.Tech CSE (AI & ML)
+- **University:** K.R. Mangalam University
 
+## About Me
 
+I am a first-year B.Tech Computer Science student specialising in Artificial Intelligence and Machine Learning. I am interested in software development, programming, Linux systems and exploring new technologies.
 
-\---
+## Repository Index
 
+| **Repository** | **Description** | **Tech Stack** | **Status** |
+|---|---|---|---|
+| [Linux](./Linux/) | Linux commands and system documentation | Ubuntu, Linux | Completed |
+| [ShellScripts](./ShellScripts/) | Bash automation scripts | Git, Bash | Completed |
+| [API](./API/) | API interaction and JSON response | Python, JSON | Completed |
+| [Portfolio](./Portfolio/) | Resume and learning roadmap | Markdown, PDF | Completed |
+| [Screenshots](./Screenshots/) | Practical work screenshots | Documentation | Completed |
 
+---
 
-\## Repository Index
+## Current Skills
 
+- Python — Beginner
+- Linux / Bash — Beginner
+- Git / GitHub — Beginner
+- HTML and CSS — Beginner
+- Markdown — Beginner
 
+---
 
-| Repository | Description | Tech Stack | Status |
+## Learning Roadmap
 
-|------------|-------------|------------|--------|
+See [LEARNING_ROADMAP.md](./Portfolio/LEARNING_ROADMAP.md) for my learning plan.
 
-| \[cse103-lab-LAB3](https://github.com/Kirtirawat88/Cse103-lab-LAB3) | CSE103 lab — Git, APIs, Shell scripting | Git, Python, Bash | Active |
+## Progress Tracker
 
-| \[developer-portfolio](https://github.com/Kirtirawat88/developer-portfolio) | This portfolio index | Markdown | Active |
+See [PROGRESS.md](./PROGRESS.md) for my project progress.
 
+---
 
+## Resume
 
-\---
+[View My Resume](./Portfolio/Resume.pdf)
 
+## Connect With Me
 
+- GitHub: [https://github.com/Kirtirawat88](https://github.com/Kirtirawat88)
+- LinkedIn: View my LinkedIn profile screenshot in the Portfolio folder.
 
-\## Current Skills
+---
 
+## Project Objective
 
-
-Python - 50%
-
-
-
-Linux / Bash - 40%
-
-
-
-Git / GitHub - 50%
-
-
-
-\---
-
-
-
-\## Learning Roadmap
-
-
-
-See \[LEARNING\_ROADMAP.md](./LEARNING\_ROADMAP.md) for my full 6-semester plan.
-
-
-
-\## Progress Tracker
-## Project Sections
-
-### Q1 - Linux
-Linux system information and command documentation.
-
-### Q2 - Shell Scripts
-Bash automation script for collecting system information.
-
-### Q3 - API
-Python script for fetching API data and JSON response.
-
-### Q4 - Portfolio
-- Professional Resume
-- Learning Roadmap
-- LinkedIn Profile Screenshot
-- GitHub Profile Screenshot
-
-## Screenshots
-Supporting screenshots of completed practical tasks.
-
-## Tools & Technologies
-- Ubuntu Linux
-- Bash Scripting
-- Python
-- Git and GitHub
-- Markdown
-
-## Objective
-To develop practical technical skills and build a professional developer portfolio.
-
-
-
-See \[PROGRESS.md](./PROGRESS.md) for coding platform progress.
-
+To develop practical technical skills, strengthen my programming foundation, and build a professional developer portfolio through continuous learning and hands-on projects.
