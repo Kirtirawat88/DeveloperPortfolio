@@ -53,7 +53,7 @@ See [PROGRESS.md](./PROGRESS.md) for my project progress.
 ## Connect With Me
 
 - GitHub: [https://github.com/Kirtirawat88](https://github.com/Kirtirawat88)
-- LinkedIn: View my LinkedIn profile screenshot in the Portfolio folder.
+- LinkedIn: https://www.linkedin.com/in/kirti-rawat-343125431?utm_source=share_via&utm_content=profile&utm_medium=member_android
 
 ---
 
