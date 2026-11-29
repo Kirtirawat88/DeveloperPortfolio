@@ -57,6 +57,35 @@ See \[LEARNING\_ROADMAP.md](./LEARNING\_ROADMAP.md) for my full 6-semester plan.
 
 
 \## Progress Tracker
+## Project Sections
+
+### Q1 - Linux
+Linux system information and command documentation.
+
+### Q2 - Shell Scripts
+Bash automation script for collecting system information.
+
+### Q3 - API
+Python script for fetching API data and JSON response.
+
+### Q4 - Portfolio
+- Professional Resume
+- Learning Roadmap
+- LinkedIn Profile Screenshot
+- GitHub Profile Screenshot
+
+## Screenshots
+Supporting screenshots of completed practical tasks.
+
+## Tools & Technologies
+- Ubuntu Linux
+- Bash Scripting
+- Python
+- Git and GitHub
+- Markdown
+
+## Objective
+To develop practical technical skills and build a professional developer portfolio.
 
 
 
